@@ -1,0 +1,676 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Your Dress &amp; Suit · Dolinhanh Bridal Atelier</title><meta name="robots" content="noindex"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap"><style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+/* Một cột hẹp như tờ phiếu đặt may của xưởng: đầu trang tên cô dâu, các mục đánh số theo thứ tự làm váy */
+:root{
+  --bg:#F5F5F2; --paper:#FFFFFF; --paper-2:#EFEEE9; --ink:#22231F; --muted:#6E6B63;
+  --line:#DEDBD2; --gold:#8A6B41; --gold-soft:#F1E8DA; --done:#3E7A5C; --done-soft:#E2EFE7;
+  --now:#A0522D; --now-soft:#F6E6DC;
+  --f-display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --f-body:"Be Vietnam Pro",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --r:12px;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#151513; --paper:#1E1E1B; --paper-2:#26261F; --ink:#ECEAE3; --muted:#A7A398;
+  --line:#34332D; --gold:#D2B386; --gold-soft:#3A3226; --done:#86C4A2; --done-soft:#1F3229;
+  --now:#E59C76; --now-soft:#3D2A20; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#151513; --paper:#1E1E1B; --paper-2:#26261F; --ink:#ECEAE3; --muted:#A7A398;
+  --line:#34332D; --gold:#D2B386; --gold-soft:#3A3226; --done:#86C4A2; --done-soft:#1F3229;
+  --now:#E59C76; --now-soft:#3D2A20; color-scheme:dark }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55;-webkit-text-size-adjust:100%}
+html[data-lang="en"] .vi, html[data-lang="vi"] .en{display:none}
+.wrap{max-width:700px;margin:0 auto;padding-block:22px 64px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-direction:column;gap:16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex-shrink:0}
+.lang button{border:0;background:none;color:var(--muted);font:inherit;font-size:12px;padding:5px 11px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.lang button:focus-visible,.copy:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+header h1{font-family:var(--f-display);font-weight:600;font-size:40px;line-height:1.05;margin:6px 0 6px;text-wrap:balance}
+header .lede{color:var(--muted);margin:0;max-width:60ch}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chips > span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.chips b{color:var(--ink);font-weight:600}
+.nowbar{background:var(--now-soft);border-radius:var(--r);padding:12px 14px;display:flex;gap:10px;align-items:flex-start}
+.nowbar .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--now);font-weight:600;white-space:nowrap;padding-top:2px}
+.nowbar p{margin:0}
+.nowbar a{color:var(--now)}
+section{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px 16px}
+section > h2{font-family:var(--f-display);font-weight:600;font-size:26px;line-height:1.15;margin:0 0 12px;display:flex;gap:10px;align-items:baseline;text-wrap:balance}
+section > h2 .num{font-family:var(--f-body);font-size:12px;font-weight:600;color:var(--gold);letter-spacing:.08em}
+.photos{display:grid;grid-template-columns:minmax(0,340px);gap:10px;margin-bottom:14px}
+.photos figure{margin:0;min-width:0}
+.photos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;display:block;background:var(--paper-2);cursor:zoom-in}
+.photos figcaption{font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.4}
+dl.spec{margin:0;display:grid;grid-template-columns:minmax(96px,30%) 1fr;border-top:1px solid var(--line)}
+dl.spec dt,dl.spec dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line)}
+dl.spec dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-right:10px;padding-top:11px}
+dl.spec dd{min-width:0}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.gift{margin-top:12px;background:var(--gold-soft);border-radius:8px;padding:10px 12px;font-size:14px}
+table.pay{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+table.pay th,table.pay td{text-align:left;padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+table.pay th{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
+table.pay td.amt{text-align:right;white-space:nowrap;font-weight:600}
+table.pay th.amt{text-align:right}
+table.pay small{display:block;color:var(--muted);font-size:12.5px;font-weight:400}
+table.pay tr.total td{border-bottom:0;font-weight:600}
+.badge{display:inline-block;font-size:11px;border-radius:999px;padding:1px 8px;margin-left:4px;vertical-align:1px;font-weight:600}
+.badge.ok{background:var(--done-soft);color:var(--done)}
+.badge.wait{background:var(--paper-2);color:var(--muted)}
+ol.steps{list-style:none;margin:0;padding:0 0 0 22px;position:relative}
+ol.steps::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.st{position:relative;padding:0 0 16px}
+.st .dot{position:absolute;left:-22px;top:5px;width:14px;height:14px;border-radius:50%;border:2px solid var(--line);background:var(--paper)}
+.st.done .dot{background:var(--done);border-color:var(--done)}
+.st.now .dot{background:var(--now);border-color:var(--now);box-shadow:0 0 0 4px var(--now-soft)}
+.sh{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:baseline}
+.sn{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.st p{margin:3px 0 2px;color:var(--muted);font-size:14px}
+.st.now p{color:var(--ink)}
+.st.pay .sb{background:var(--gold-soft);border-radius:8px;padding:8px 10px;margin-top:-4px}
+.when{font-size:12px;color:var(--gold);font-weight:500}
+.pill{font-size:11px;border-radius:999px;padding:1px 8px;background:var(--paper-2);color:var(--muted)}
+.st.done .pill{background:var(--done-soft);color:var(--done)}
+.st.now .pill{background:var(--now-soft);color:var(--now);font-weight:600}
+ul.terms{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:7px}
+ul.terms li::marker{color:var(--gold)}
+.agree{margin-top:14px;border:1px dashed var(--gold);border-radius:8px;padding:12px;text-align:center}
+.agree b{font-family:var(--f-display);font-size:22px}
+.bank{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bank div{background:var(--paper-2);border-radius:8px;padding:9px 11px;min-width:0}
+.bank span{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.bank b{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+a{color:var(--gold)}
+footer{text-align:center;color:var(--muted);font-size:12.5px;line-height:1.7}
+footer .brand{font-family:var(--f-display);font-size:20px;color:var(--ink);letter-spacing:.04em}
+.st p a{color:var(--gold)}
+.do{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin:10px 0 6px}
+.do video{width:min(280px,100%);height:auto;border-radius:8px;background:var(--paper-2);display:block}
+.do a{display:block;width:100%}
+.do img{width:100%;height:auto;border-radius:8px;display:block;border:1px solid var(--line)}
+.do-l{margin:6px 0 2px!important;font-size:13px!important}
+.btn-s{display:inline-block;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:999px;padding:7px 15px;font:inherit;font-size:13.5px;text-decoration:none;cursor:pointer}
+.btn-s.vien{background:var(--paper);color:var(--ink)}
+.btn-s:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.sign{margin-top:16px;border:1px dashed var(--gold);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.sign h3{font-family:var(--f-display);font-size:22px;margin:0}
+.sign label{font-size:13px;color:var(--muted)}
+.sign input[type=text]{font:inherit;font-size:16px;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+#kyCv{width:100%;height:auto;aspect-ratio:3/1;border:1px solid var(--line);border-radius:8px;background:#fff;touch-action:none;cursor:crosshair}
+.sign-r{display:flex;gap:8px;flex-wrap:wrap}
+.sign .chk{display:flex;gap:8px;align-items:flex-start;color:var(--ink);font-size:14px;cursor:pointer}
+.sign .chk input{width:20px;height:20px;flex-shrink:0;accent-color:var(--done);margin:1px 0 0}
+.loi{color:var(--now);font-size:13.5px;margin:0}
+#kyAnh{width:100%;border:1px solid var(--line);border-radius:8px}
+.sd{display:flex;flex-direction:column}
+.sd-r{display:grid;grid-template-columns:26px 1fr 104px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);cursor:text}
+.sd-n{font-size:12px;color:var(--gold);font-weight:600;font-variant-numeric:tabular-nums;text-align:center}
+.sd-t{min-width:0;display:flex;flex-direction:column}
+.sd-t b{font-weight:500;font-size:14.5px}
+.sd-t i{font-style:normal;font-size:12px;color:var(--muted)}
+.sd-o{display:flex;align-items:center;gap:5px}
+.sd-o input{width:100%;min-width:0;font:inherit;font-size:16px;padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.sd-o input:focus-visible,.sign input:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.sd-o em{font-style:normal;font-size:12px;color:var(--muted);width:20px}
+.sd-tt,.daky{background:var(--done-soft);color:var(--done);border-radius:8px;padding:9px 12px;font-size:14px;margin:0 0 10px}
+.daky img{display:block;max-width:220px;max-height:70px;margin-top:6px;background:#fff;border-radius:6px;padding:4px}
+.due{background:var(--now-soft);color:var(--now);border-radius:8px;padding:9px 12px;margin:0 0 10px;font-size:14.5px}
+/* nội bộ */
+.nb{background:var(--paper);border:1px solid var(--gold);border-radius:var(--r);padding:16px}
+.nb h2{font-family:var(--f-display);font-size:24px;margin:0 0 10px}
+.nb .sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.nb .sum div{background:var(--paper-2);border-radius:8px;padding:8px 10px;min-width:0}
+.nb .sum span{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.nb .sum b{font-variant-numeric:tabular-nums}
+ul.viec{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+ul.viec label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}
+ul.viec input,.tk input{width:20px;height:20px;accent-color:var(--done);flex-shrink:0;margin:1px 0 0}
+ul.viec small{display:block;color:var(--gold);font-size:12px}
+ul.viec input:checked + span{color:var(--muted);text-decoration:line-through}
+.tk{display:inline-flex;gap:6px;align-items:center;font-size:12px;color:var(--muted);margin-top:4px;cursor:pointer}
+textarea{width:100%;min-height:90px;font:inherit;font-size:14px;color:var(--ink);background:var(--paper-2);border:1px solid var(--line);border-radius:8px;padding:10px}
+pre.tin{white-space:pre-wrap;font:inherit;font-size:14px;background:var(--paper-2);border-radius:8px;padding:12px;margin:0 0 8px}
+.copy{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer}
+.save{font-size:12px;color:var(--muted);margin-left:8px}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;z-index:20;padding:20px}
+.lb img{max-height:100%;max-width:100%;border-radius:6px}
+@media (max-width:520px){
+  header h1{font-size:33px}
+  .nb .sum{grid-template-columns:1fr 1fr}
+  .bank{grid-template-columns:1fr}
+  dl.spec{grid-template-columns:1fr}
+  dl.spec dt{border-bottom:0;padding-bottom:0}
+}
+@media print{
+  .lang,.copy,.lb{display:none!important}
+  body{background:#fff}
+  section{break-inside:avoid-page;border-color:#ccc}
+  .photos img{aspect-ratio:auto;max-height:70mm;object-fit:contain}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.dan-h{font-size:14px;font-weight:600;margin:14px 0 8px}
+.photos.dan{grid-template-columns:repeat(2,minmax(0,1fr))}
+.photos.dan img{aspect-ratio:auto;object-fit:contain;max-height:300px}
+
+.sk-h{font-family:var(--f-display);font-weight:600;font-size:20px;line-height:1.2;margin:0 0 8px}
+.photos.sk{grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px;margin-bottom:8px}
+.photos.sk img{aspect-ratio:1792/2400;object-fit:contain;background:#F2F1EE}
+
+.photos.dan.ren{grid-template-columns:minmax(0,1fr);max-width:min(620px,100%)}
+.photos.dan.ren img{max-height:none;width:100%;height:auto;aspect-ratio:auto}
+
+.vay{border-top:1px solid var(--line,#E4E1DA);padding-top:18px;margin-top:18px}
+.vay:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.vay-h{font-family:var(--f-display);font-weight:600;font-size:24px;font-variant-numeric:lining-nums;line-height:1.2;margin:0 0 10px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.vay-h .gia{font-style:normal;font-family:var(--f-body,inherit);font-size:15px;color:var(--muted);font-weight:500;font-variant-numeric:lining-nums}
+.buoc{font-size:14px;font-weight:600;margin:14px 0 8px;display:flex;align-items:center;gap:8px}
+.buoc .so{flex:none;display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12px;align-items:center;justify-content:center}
+.opt{border:1.5px solid var(--line,#E4E1DA);border-radius:12px;padding:8px;transition:border-color .15s}
+.opt img+img{margin-top:6px}
+.opt .chon-btn{margin-top:8px}
+.opt.chon{border-color:var(--gold,#A8865B);box-shadow:0 0 0 2px var(--gold,#A8865B) inset}
+.opt.chon .chon-btn{background:var(--gold,#A8865B);border-color:var(--gold,#A8865B);color:#fff}
+.chot{margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+
+.hang{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-bottom:6px}
+.hang figure{margin:0;min-width:0}
+.hang img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:8px;display:block;background:var(--paper-2);cursor:zoom-in}
+.hang figure.khach img{outline:2px solid var(--gold,#A8865B);outline-offset:-2px}
+.hang figcaption{font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.3}
+.buoc .mui{color:var(--muted);font-weight:400}
+.luoi-chon{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.luoi-chon .opt{margin:0;min-width:0;display:flex;flex-direction:column}
+.luoi-chon .opt img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;display:block;cursor:zoom-in}
+.luoi-chon .opt img+img{display:none}
+.luoi-chon .opt figcaption{font-size:12px;line-height:1.35;margin-top:6px;flex:1}
+.luoi-chon .opt .chon-btn{margin-top:6px;width:100%;padding:6px 8px;font-size:12.5px}
+.so-anh{position:absolute}
+.lb-nhieu{flex-direction:column;overflow:auto;justify-content:flex-start;gap:10px}
+.lb-nhieu img{max-height:none;width:min(900px,100%)}
+/* 1 hàng, vuốt ngang trên điện thoại */
+.hang,.luoi-chon{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:6px;scrollbar-width:thin}
+.hang>figure{flex:0 0 132px;scroll-snap-align:start}
+.luoi-chon>.opt{flex:0 0 160px;scroll-snap-align:start}
+.vuot{font-size:11.5px;color:var(--muted);margin:-2px 0 6px}
+@media (min-width:700px){.hang>figure{flex-basis:150px}.luoi-chon>.opt{flex-basis:180px}}
+.hang>.opt{flex:0 0 160px;scroll-snap-align:start;margin:0;display:flex;flex-direction:column}
+.hang>.opt img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;display:block;cursor:zoom-in}
+.hang>.opt img+img{display:none}
+.hang>.opt figcaption{font-size:11.5px;line-height:1.3;margin-top:5px;flex:1}
+.hang>.opt .chon-btn{margin-top:6px;width:100%;padding:6px 8px;font-size:12.5px}
+.buoc{flex-wrap:wrap}
+.buoc{flex-wrap:nowrap;white-space:nowrap;font-size:13px;gap:5px;overflow:hidden}
+.buoc .so{width:19px;height:19px;font-size:11px}
+.buoc .mui{margin:0 1px}
+.lb{background:rgba(0,0,0,.94)}
+.lb-x{position:fixed;top:max(12px,env(safe-area-inset-top));right:12px;z-index:30;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:#111;font-size:30px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.lb-nhieu{padding-top:70px}
+/* đều nhau */
+.hang>figure,.hang>.opt{flex:0 0 140px;min-width:0}
+.hang>.opt{border:0;padding:0;border-radius:0;box-shadow:none}
+.hang img,.hang>.opt img{width:100%;aspect-ratio:3/4;height:auto;object-fit:cover;object-position:top;border-radius:8px}
+.hang>.opt.chon{box-shadow:none}
+.hang>.opt.chon img:first-child{outline:3px solid var(--gold,#A8865B);outline-offset:-3px}
+.hang figcaption{font-size:11.5px;line-height:1.3;margin-top:5px;min-height:2.6em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hang>.opt .chon-btn{margin-top:4px;width:100%;padding:5px 6px;font-size:12px}
+@media (min-width:700px){.hang>figure,.hang>.opt{flex-basis:150px}}
+/* ngang đều: đúng 3 ô vừa khít bề ngang */
+.hang{align-items:flex-start}
+.hang>figure,.hang>.opt{flex:0 0 calc((100% - 16px)/3)}
+@media (min-width:700px){.hang>figure,.hang>.opt{flex-basis:calc((100% - 32px)/5)}}
+/* dấu phóng to trên mỗi ô */
+.hang>figure{position:relative}
+.hang>figure::after{content:"";position:absolute;top:6px;right:6px;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.9) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23222' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6'/%3E%3Cpath d='M15 15l5 5M10.5 8v5M8 10.5h5'/%3E%3C/svg%3E") center/15px no-repeat;box-shadow:0 1px 4px rgba(0,0,0,.25);pointer-events:none}
+.buoc-nut{all:unset;display:inline-flex;align-items:center;gap:5px;cursor:pointer;border-bottom:1.5px dashed var(--muted);padding-bottom:1px}
+.buoc-nut:focus-visible{outline:2px solid var(--gold,#A8865B);outline-offset:2px}
+.lb-cap{color:#fff;font-size:13px;margin:-4px 0 10px;text-align:center}
+.lb-gal{display:block;padding:0}
+.gal-tr{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.gal-tr::-webkit-scrollbar{display:none}
+.gal-sl{flex:0 0 100%;height:100%;scroll-snap-align:center;overflow-y:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:70px 14px 60px;box-sizing:border-box}
+.gal-sl img{max-width:100%;max-height:calc(100% - 40px);object-fit:contain;border-radius:6px}
+.gal-sl img+img{max-height:none}
+.gal-sl:has(img+img){justify-content:flex-start}
+.gal-dem{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);color:#fff;font-size:13px;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:999px;z-index:31}
+.gal-nut{position:fixed;top:50%;transform:translateY(-50%);z-index:31;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#111;font-size:28px;line-height:1;cursor:pointer}
+.gal-truoc{left:8px}.gal-sau{right:8px}
+
+.sk2-h{font-family:var(--f-display);font-weight:600;font-size:18px;margin:14px 0 6px;padding-top:10px;border-top:1px dashed var(--line)}
+
+/* 2 ảnh váy 2 cột, suit 1 ảnh */
+#vay1 .hang,#vay2 .hang{display:grid;grid-template-columns:1fr 1fr;gap:10px;overflow:visible}
+#vay1 .hang figure,#vay2 .hang figure{width:auto;max-width:none;min-width:0}
+#vay1 .hang img,#vay2 .hang img{width:100%;height:auto;aspect-ratio:3/4.6;object-fit:cover;object-position:top}
+.steps .sb a.btn-s{color:var(--bg)!important}
+
+#vay2{margin-top:18px}#vay2 .hang{grid-template-columns:1fr;max-width:340px}
+</style></head><body><div class="wrap">
+
+<div class="top">
+  <div class="eyebrow">Dolinhanh Bridal Atelier · Made to measure</div>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" id="l_en" data-l="en">English</button>
+    <button type="button" id="l_vi" data-l="vi">Tiếng Việt</button>
+  </div>
+</div>
+
+<header>
+  <h1><span class="en">Your dress &amp; suit</span><span class="vi">Váy + suit may đo của So</span></h1>
+  <p class="lede"><span class="en">Everything about your made-to-measure dress and bridal suit in one place: the designs, payments, next steps and our order agreement.</span><span class="vi">Mọi thông tin về váy + suit may đo: mẫu, thanh toán, các bước tiếp theo và hợp đồng đặt may.</span></p>
+  <div class="chips">
+    <span><span class="en">Bride</span><span class="vi">Cô dâu</span> <b>So</b></span>
+    <span><span class="en">Wedding</span><span class="vi">Ngày cưới</span> <b><span class="en">7 May 2027</span><span class="vi">7/5/2027</span></b></span>
+    <span><span class="en">In Paris by</span><span class="vi">Tới Paris trước</span> <b><span class="en">26 April 2027</span><span class="vi">26/4/2027</span></b></span>
+    <span><span class="en">Order</span><span class="vi">Mã đơn</span> <b>MTM-1812-SO</b></span>
+  </div>
+</header>
+
+<div class="nowbar">
+  <span class="k"><span class="en">Next step</span><span class="vi">Bước tiếp</span></span>
+  <p><span class="en">Your US$200 deposit has arrived, thank you! Please read this page and <b><a href="#sign">sign the agreement online</a></b>, then we start your sketches.</span><span class="vi">Cọc US$200 đã về · khách đọc trang này và <b><a href="#sign">ký hợp đồng online</a></b>, rồi shop bắt đầu vẽ sketch.</span></p>
+</div>
+
+<section id="sketch">
+  <h2><span class="num">1</span><span class="en">Your designs</span><span class="vi">Mẫu váy + suit</span></h2>
+  <div class="vay" id="vay1">
+  <h3 class="vay-h"><span class="en">Wedding dress</span><span class="vi">Váy cưới</span> <i class="gia">US$1,580</i></h3>
+  <p class="vuot"><span class="en">Your photos · tap to see them larger</span><span class="vi">Ảnh khách gửi · bấm để xem to</span></p>
+  <div class="hang">
+    <figure class="khach"><img src="img/153de12fe34f.jpg" alt="Dress shape with the flower at the hip and long train" loading="lazy"><figcaption><span class="en">Shape, flower, train</span><span class="vi">Dáng, hoa, đuôi</span></figcaption></figure>
+    <figure class="khach"><img src="img/6a6aa5c7f58d.jpg" alt="Pleated strapless top with slit" loading="lazy"><figcaption><span class="en">Top and slit</span><span class="vi">Thân trên, xẻ tà</span></figcaption></figure>
+  </div>
+  <dl class="spec">
+    <dt><span class="en">Top</span><span class="vi">Thân trên</span></dt><dd><span class="en">Strapless, with the folded band across the bust and draped pleats across the waist</span><span class="vi">Cúp ngang, bản gập ngang ngực, xếp nếp chéo eo</span></dd>
+    <dt><span class="en">Skirt</span><span class="vi">Chân váy</span></dt><dd><span class="en">The shape of your first photo, with the large flower at the hip, the long train and a slit</span><span class="vi">Dáng theo ảnh đầu, hoa lớn ở hông, đuôi dài, có xẻ tà</span></dd>
+    <dt><span class="en">Fabric</span><span class="vi">Vải</span></dt><dd><span class="en">Satin or mikado, chosen together after the sketch</span><span class="vi">Satin hoặc mikado, chọn sau sketch</span></dd>
+  </dl>
+  </div>
+  <div class="vay" id="vay2">
+  <h3 class="vay-h"><span class="en">Bridal suit</span><span class="vi">Suit cô dâu</span> <i class="gia">US$980</i></h3>
+  <div class="hang">
+    <figure class="khach"><img src="img/05aa35906075.jpg" alt="Bridal suit with long skirt" loading="lazy"><figcaption><span class="en">Jacket and long skirt</span><span class="vi">Áo vest + chân váy dài</span></figcaption></figure>
+  </div>
+  <dl class="spec">
+    <dt><span class="en">Suit</span><span class="vi">Suit</span></dt><dd><span class="en">Fitted peplum jacket with a shawl collar, and the long skirt</span><span class="vi">Áo vest peplum cổ shawl, chân váy dài</span></dd>
+    <dt><span class="en">Fabric</span><span class="vi">Vải</span></dt><dd><span class="en">Satin or mikado, chosen together after the sketch</span><span class="vi">Satin hoặc mikado, chọn sau sketch</span></dd>
+  </dl>
+  </div>
+  <dl class="spec">
+    <dt><span class="en">Choosing the fabric</span><span class="vi">Chọn vải</span></dt><dd><span class="en">Shiny or matte, and a smooth surface or one with a visible weave</span><span class="vi">Bóng hay không bóng · mịn hay thấy sợi dệt</span></dd>
+    <dt><span class="en">Ready by</span><span class="vi">Xong trước</span></dt><dd><span class="en">End of March 2027, handmade</span><span class="vi">Cuối tháng 3/2027, làm tay</span></dd>
+  </dl>
+  <div class="gift"><span class="en"><b>Our gifts:</b> US$100 off your dress, and a ready-made veil from our collection at <a href="https://vietnamweddingveil.com" target="_blank" rel="noopener">vietnamweddingveil.com</a>.</span><span class="vi"><b>Quà tặng:</b> giảm US$100 vào váy + 1 voan có sẵn trong bộ sưu tập <a href="https://vietnamweddingveil.com" target="_blank" rel="noopener">vietnamweddingveil.com</a>.</span></div>
+  <p class="note"><span class="en">Final details are set in your sketches. You can change them until you love them, and you approve them before we start sewing.</span><span class="vi">Chi tiết cuối cùng chốt trên sketch, khách được chỉnh tới khi ưng, duyệt rồi mới may.</span></p>
+</section>
+
+<section>
+  <h2><span class="num">2</span><span class="en">Price &amp; payments</span><span class="vi">Giá &amp; thanh toán</span></h2>
+  <table class="pay">
+    <thead><tr><th><span class="en">Payment</span><span class="vi">Đợt</span></th><th class="amt"><span class="en">Amount</span><span class="vi">Số tiền</span></th></tr></thead>
+    <tbody>
+      <tr><td><span class="en">Wedding dress</span><span class="vi">Váy cưới</span></td><td class="amt">US$1,580</td></tr>
+      <tr><td><span class="en">Bridal suit</span><span class="vi">Suit cô dâu</span></td><td class="amt">US$980</td></tr>
+      <tr><td><span class="en">Your discount</span><span class="vi">Giảm giá</span><small><span class="en">Taken off your dress</span><span class="vi">Trừ vào váy</span></small></td><td class="amt">−US$100</td></tr>
+      <tr class="total"><td><span class="en">Total</span><span class="vi">Tổng</span><small><span class="en">Gift veil included · shipping not included</span><span class="vi">Đã gồm voan tặng · chưa gồm ship</span></small></td><td class="amt">US$2,460</td></tr>
+      <tr><td><span class="en">1 · Deposit</span><span class="vi">1 · Cọc</span> <span class="badge ok"><span class="en">Received, thank you</span><span class="vi">Đã nhận</span></span><small><span class="en">For your sketches · part of the total</span><span class="vi">Để vẽ sketch · tính vào tổng</span></small></td><td class="amt">US$200</td></tr>
+      <tr><td><span class="en">2 · Rest of 40%</span><span class="vi">2 · Phần còn lại của 40%</span> <span class="badge wait"><span class="en">After your sketches</span><span class="vi">Sau sketch</span></span><small><span class="en">40% less your deposit · we order the fabric</span><span class="vi">40% trừ cọc · nhập vải</span></small></td><td class="amt">US$784</td></tr>
+      <tr><td><span class="en">3 · 30%</span><span class="vi">3 · 30%</span> <span class="badge wait"><span class="en">Corset &amp; jacket</span><span class="vi">Dựng corset + áo</span></span><small><span class="en">When we build the corset and the jacket</span><span class="vi">Khi dựng corset + áo vest</span></small></td><td class="amt">US$738</td></tr>
+      <tr><td><span class="en">4 · 30%</span><span class="vi">4 · 30%</span> <span class="badge wait"><span class="en">When finished</span><span class="vi">Khi xong</span></span><small><span class="en">You approve both finished pieces, then we hand them over</span><span class="vi">Khách duyệt cả 2 món rồi mới giao</span></small></td><td class="amt">US$738</td></tr>
+      <tr class="total"><td><span class="en">Still to pay after the deposit</span><span class="vi">Còn phải trả sau cọc</span></td><td class="amt">US$2,260</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">3</span><span class="en">Your steps</span><span class="vi">Các bước làm</span></h2>
+  <p class="note" style="margin:0 0 12px"><span class="en">You pay first, then we make each step. Coloured boxes = payment steps.</span><span class="vi">Khách trả trước, shop làm từng bước · ô màu = bước thanh toán.</span></p>
+  <ol class="steps">
+<li class="st done">
+  <div class="dot" aria-hidden="true"></div>
+  <div class="sb">
+    <div class="sh"><span class="sn">1</span><b><span class="en">Choose your designs</span><span class="vi">Chọn mẫu</span></b><span class="pill"><span class="en">Done</span><span class="vi">Xong</span></span></div>
+    <p><span class="en">Dress: pleated strapless top, the flower at the hip, long train and slit. Suit: peplum jacket with the long skirt.</span><span class="vi">Váy: cúp ngang xếp nếp, hoa ở hông, đuôi dài, xẻ tà · Suit: vest peplum + chân váy dài</span></p>
+    <div class="when"><span class="en">15 Dec 2026</span><span class="vi">15/12/2026</span></div>
+    
+  </div>
+</li>
+<li class="st done">
+  <div class="dot" aria-hidden="true"></div>
+  <div class="sb">
+    <div class="sh"><span class="sn">2</span><b><span class="en">Get your quote</span><span class="vi">Nhận báo giá</span></b><span class="pill"><span class="en">Done</span><span class="vi">Xong</span></span></div>
+    <p><span class="en">US$2,460 for both pieces, with US$100 off your dress and a gift veil.</span><span class="vi">US$2,460 cả 2 món · đã giảm US$100 vào váy + tặng voan</span></p>
+    <div class="when"><span class="en">15 Dec 2026</span><span class="vi">15/12/2026</span></div>
+    
+  </div>
+</li>
+<li class="st now pay">
+  <div class="dot" aria-hidden="true"></div>
+  <div class="sb">
+    <div class="sh"><span class="sn">3</span><b><span class="en">Deposit and agreement</span><span class="vi">Cọc + ký hợp đồng</span></b><span class="pill"><span class="en">Your turn</span><span class="vi">Đến lượt khách</span></span></div>
+    <p><span class="en">Your US$200 has arrived, thank you! Please <a href='#sign'>sign the agreement</a>.</span><span class="vi">Cọc US$200 đã về · khách <a href='#sign'>ký hợp đồng</a></span></p>
+    <div class="when"><span class="en">December 2026</span><span class="vi">Tháng 12/2026</span></div>
+    
+  </div>
+</li>
+<li class="st next">
+  <div class="dot" aria-hidden="true"></div>
+  <div class="sb">
+    <div class="sh"><span class="sn">4</span><b><span class="en">Your sketches</span><span class="vi">Vẽ sketch</span></b><span class="pill"><span class="en">Coming</span><span class="vi">Sắp tới</span></span></div>
+    <p><span class="en">We draw the dress and the suit, and adjust them with you on WhatsApp until you love them.</span><span class="vi">Vẽ sketch váy + suit, chỉnh theo ý khách qua WhatsApp tới khi ưng</span></p>
+    <div class="when"><span class="en">Right after you sign</span><span class="vi">Ngay sau khi ký</span></div>
+    
+  </div>
+</li>
+<li class="st next pay">
+  <div class="dot" aria-hidden="true"></div>
+  <div class="sb">
+    <div class="sh"><span class="sn">5</span><b><span class="en">Fabric and payment 2</span><span class="vi">Chọn vải + thanh toán đợt 2</span></b><span class="pill"><span class="en">Coming</span><span class="vi">Sắp tới</span></span></div>
+    <p><span class="en">We choose the fabric together (shiny or matte, smooth or with a visible weave). Then US$784, the rest of the first 40%, and we order the fabric.</span><span class="vi">Chọn vải (bóng/không bóng, mịn/thấy sợi dệt) · rồi US$784 (phần còn lại của 40%) · nhập vải</span></p>
+    <div class="when"><span class="en">After you approve the sketches</span><span class="vi">Sau khi khách duyệt sketch</span></div>
+    
+  </div>
+</li>
+<li class="st next">
+  <div class="dot" aria-hidden="true"></div>
+  <div class="sb">
+    <div class="sh"><span class="sn">6</span><b><span class="en">Measure at home</span><span class="vi">Tự đo tại nhà</span></b><span class="pill"><span class="en">Coming</span><span class="vi">Sắp tới</span></span></div>
+    <p><span class="en">Follow our measuring guide (1‑minute clip + chart); we check and confirm your measurements before we build the corset and jacket.</span><span class="vi">Đo theo hướng dẫn (clip 1 phút + ảnh) · shop kiểm và xác nhận số đo trước khi dựng corset + áo</span></p><div class="do"><video controls playsinline preload="none" poster="https://vietnamweddinggown.com/anh/do-so-do/clip-do-so-do-en.jpg" width="720" height="1280"><source src="https://vietnamweddinggown.com/anh/do-so-do/clip-do-so-do-en.mp4" type="video/mp4"></video><a href="https://vietnamweddinggown.com/anh/do-so-do/bang-14-so-do-en.jpg" target="_blank" rel="noopener"><img src="https://vietnamweddinggown.com/anh/do-so-do/bang-14-so-do-en.jpg" alt="Measuring chart: 14 measurements" loading="lazy"></a></div><p class="do-l"><a class="btn-s" href="#measure"><span class="en">Fill in your measurement card</span><span class="vi">Điền phiếu số đo</span></a> <span class="en">It saves here on this page. When we ask you (after payment 2), save them here and send 3 full‑body photos (front · side · back) on WhatsApp.</span><span class="vi">Khi shop nhắc (sau đợt 2), lưu trên trang này · gửi thêm 3 ảnh toàn thân (trước · ngang · sau) qua WhatsApp.</span><span hidden></span></p>
+    <div class="when"><span class="en">After payment 2</span><span class="vi">Sau đợt 2</span></div>
+    
+  </div>
+</li>
+<li class="st next pay">
+  <div class="dot" aria-hidden="true"></div>
+  <div class="sb">
+    <div class="sh"><span class="sn">7</span><b><span class="en">Payment 3: 30%</span><span class="vi">Thanh toán đợt 3: 30%</span></b><span class="pill"><span class="en">Coming</span><span class="vi">Sắp tới</span></span></div>
+    <p><span class="en">US$738. We build the corset and the jacket and send photos and clips, or show them on a video call, so you can approve the shape.</span><span class="vi">US$738 · dựng corset + áo vest, gửi ảnh/clip hoặc gọi video để khách duyệt dáng</span></p>
+    <div class="when"><span class="en">When we build the corset and jacket</span><span class="vi">Khi dựng corset + áo</span></div>
+    
+  </div>
+</li>
+<li class="st next pay">
+  <div class="dot" aria-hidden="true"></div>
+  <div class="sb">
+    <div class="sh"><span class="sn">8</span><b><span class="en">Final payment: 30%</span><span class="vi">Thanh toán cuối: 30%</span></b><span class="pill"><span class="en">Coming</span><span class="vi">Sắp tới</span></span></div>
+    <p><span class="en">US$738. You see both finished pieces and your veil in photos, clips or on a video call and confirm before we hand them over.</span><span class="vi">US$738 · khách xem váy + suit + voan qua ảnh/clip/gọi video, xác nhận rồi giao</span></p>
+    <div class="when"><span class="en">End of March 2027</span><span class="vi">Cuối tháng 3/2027</span></div>
+    
+  </div>
+</li>
+<li class="st next">
+  <div class="dot" aria-hidden="true"></div>
+  <div class="sb">
+    <div class="sh"><span class="sn">9</span><b><span class="en">Receive them</span><span class="vi">Nhận hàng</span></b><span class="pill"><span class="en">Coming</span><span class="vi">Sắp tới</span></span></div>
+    <p><span class="en">Your friend collects them in Vietnam (planned 6 to 16 April), or we ship by DHL or FedEx by the end of March to reach Paris by 26 April.</span><span class="vi">Bạn của khách nhận tại Việt Nam (dự kiến 6–16/4), hoặc gửi DHL/FedEx cuối tháng 3, tới Paris trước 26/4</span></p>
+    <div class="when"><span class="en">Before 26 April 2027</span><span class="vi">Trước 26/4/2027</span></div>
+    
+  </div>
+</li>
+  </ol>
+</section>
+
+<section id="agreement">
+  <h2><span class="num">4</span><span class="en">Order agreement</span><span class="vi">Hợp đồng đặt may</span></h2>
+  <p class="note" style="margin:0 0 10px"><span class="en">Between Dolinhanh Bridal Atelier (Vietnam) and the bride (France) for one made-to-measure wedding dress and one bridal suit, order MTM-1812-SO, dated 18 December 2026.</span><span class="vi">Giữa Dolinhanh Bridal Atelier (Việt Nam) và cô dâu (Pháp), may 1 váy cưới + 1 suit cô dâu theo số đo, mã đơn MTM-1812-SO, ngày 18/12/2026.</span></p>
+  <ul class="terms">
+    <li><span class="en"><b>Price:</b> US$2,460 for the dress and suit in section 1 (US$1,580 + US$980, less US$100 off the dress), with a ready-made gift veil. Anything you add later is quoted first and only added if you agree.</span><span class="vi"><b>Giá:</b> US$2,460 cho váy + suit ở mục 1 (1,580 + 980, trừ US$100 vào váy), gồm voan có sẵn tặng · thêm gì sau này thì báo giá trước, khách đồng ý mới cộng.</span></li>
+    <li><span class="en"><b>Payments:</b> US$200 deposit (received) · US$784 (40% less the deposit) · US$738 (30%) · US$738 (30%). You pay each part first, then we start that step. Bank transfer by Wise, Remitly or SWIFT.</span><span class="vi"><b>Thanh toán:</b> cọc US$200 (đã nhận) · US$784 (40% trừ cọc) · US$738 (30%) · US$738 (30%) · trả trước từng đợt rồi shop làm bước đó · chuyển khoản Wise/Remitly/SWIFT.</span></li>
+    <li><span class="en"><b>Confirmed in writing:</b> before sewing, we both confirm the sketches, fabric, colour and measurements on WhatsApp.</span><span class="vi"><b>Chốt bằng chữ:</b> trước khi may, hai bên xác nhận sketch, vải, màu, số đo trên WhatsApp.</span></li>
+    <li><span class="en"><b>How close:</b> both pieces are handmade and come out about 90% like your photos.</span><span class="vi"><b>Độ giống:</b> làm tay, giống ảnh khoảng 90%.</span></li>
+    <li><span class="en"><b>Your measurements:</b> you measure at home with our guide, and we check them with you. Tell us if your size changes.</span><span class="vi"><b>Số đo:</b> khách tự đo theo hướng dẫn, shop kiểm lại · số đo thay đổi thì báo shop.</span></li>
+    <li><span class="en"><b>Fit:</b> we approve the shape with you by photos, videos or a video call, not an in‑person fitting. Small alterations where you live may be needed, at your cost.</span><span class="vi"><b>Độ vừa:</b> duyệt dáng qua ảnh/clip/gọi video, không thử trực tiếp · sửa nhỏ tại nơi ở (nếu cần) khách tự chịu.</span></li>
+    <li><span class="en"><b>Timing:</b> both pieces are finished by the end of March 2027, provided each payment and approval arrives on time.</span><span class="vi"><b>Thời gian:</b> xong cả 2 món trước cuối tháng 3/2027, với điều kiện khách trả tiền và duyệt đúng hẹn.</span></li>
+    <li><span class="en"><b>Delivery:</b> your friend collects both pieces in Vietnam (planned 6 to 16 April 2027), or we ship them by DHL or FedEx by the end of March to reach Paris by 26 April. Shipping (about US$80 to 150) and import duties, if any, are paid by you.</span><span class="vi"><b>Giao hàng:</b> bạn của khách nhận tại Việt Nam (dự kiến 6–16/4/2027), hoặc shop gửi DHL/FedEx cuối tháng 3 để tới Paris trước 26/4 · ship (~US$80–150) + thuế nhập khẩu (nếu có) khách trả.</span></li>
+    <li><span class="en"><b>Cancelling:</b> payments are not refunded once the step they cover has started.</span><span class="vi"><b>Huỷ đơn:</b> không hoàn tiền khi bước đã trả tiền đã bắt đầu.</span></li>
+  </ul>
+  <div class="daky" id="daKy" hidden></div>
+  <div class="sign" id="sign">
+    <h3><span class="en">Sign online</span><span class="vi">Ký online</span></h3>
+    <label for="kyTen"><span class="en">Your full name</span><span class="vi">Họ tên khách</span></label>
+    <input id="kyTen" type="text" autocomplete="name" value="">
+    <label><span class="en">Sign here with your finger or mouse</span><span class="vi">Ký bằng ngón tay hoặc chuột</span></label>
+    <canvas id="kyCv" width="600" height="200" aria-label="Signature pad"></canvas>
+    <div class="sign-r"><button type="button" class="btn-s vien" id="kyXoa"><span class="en">Clear</span><span class="vi">Ký lại</span></button></div>
+    <label class="chk"><input type="checkbox" id="kyDongY"> <span><span class="en">I have read and agree to this order agreement.</span><span class="vi">Tôi đã đọc và đồng ý hợp đồng này.</span></span></label>
+    <button type="button" class="btn-s" id="kyTao"><span class="en">Sign &amp; create my agreement</span><span class="vi">Ký &amp; tạo hợp đồng</span></button>
+    <p class="loi" id="kyLoi" hidden></p>
+    <div id="kyKq" hidden>
+      <img id="kyAnh" alt="Signed order agreement">
+      <div class="sign-r">
+        <a class="btn-s" id="kyLuu" href="#" download="Dolinhanh-agreement-MTM-1812-SO.png"><span class="en">Save the signed agreement</span><span class="vi">Lưu ảnh hợp đồng</span></a>
+        <a class="btn-s vien" href="https://wa.me/84359950588?text=Hi%20Dolinhanh%20Bridal%20Atelier%2C%20I%20have%20signed%20my%20order%20agreement%20MTM-1812-SO." target="_blank" rel="noopener"><span class="en">Open WhatsApp</span><span class="vi">Mở WhatsApp</span></a>
+      </div>
+      <p class="note"><span class="en">Save the image, then attach it in our WhatsApp chat. We keep a copy and send you our countersigned version.</span><span class="vi">Khách lưu ảnh rồi gửi vào khung chat WhatsApp · shop lưu lại và gửi bản shop ký xác nhận.</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="measure">
+  <h2><span class="num">5</span><span class="en">Your measurements</span><span class="vi">Số đo của khách</span></h2>
+  <p class="due"><span class="en">No rush: we'll ask you to measure <b>after payment 2</b>, before we build your corset and jacket</span><span class="vi">Chưa cần đo ngay · shop nhắc khách đo <b>sau đợt 2</b>, trước khi dựng corset + áo</span></p>
+  <p class="note" style="margin:0 0 10px"><span class="en">Ask someone to measure you with the guide in step 6, in your wedding underwear. All numbers in cm. Tap Save: it stays here for you and for us.</span><span class="vi">Nhờ người đo theo hướng dẫn ở bước 6, mặc nội y ngày cưới · đơn vị cm · bấm Lưu là lưu luôn trên trang cho cả khách và shop.</span></p>
+  <p class="sd-tt" id="sdTT" hidden></p>
+  <div class="sd" data-api="https://script.google.com/macros/s/AKfycbwk-MGoHzM6c7bb9FX5jevAI6H83bmhwePw5gcvvAYKISomIvJ4m1daPpG70rVo3KVhTQ/exec" data-don="MTM-1812-SO">
+<label class="sd-r" for="sd1"><span class="sd-n">1</span><span class="sd-t"><b><span class="en">Full bust</span><span class="vi">Vòng ngực đầy</span></b><i><span class="en">Over both apexes, level across the back</span><span class="vi">Qua 2 đỉnh ngực, thước ngang ở lưng</span></i></span><span class="sd-o"><input id="sd1" data-n="1" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd2"><span class="sd-n">2</span><span class="sd-t"><b><span class="en">High bust</span><span class="vi">Vòng ngực trên</span></b><i><span class="en">Under the arms, above the bust</span><span class="vi">Sát dưới nách, trên bầu ngực</span></i></span><span class="sd-o"><input id="sd2" data-n="2" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd3"><span class="sd-n">3</span><span class="sd-t"><b><span class="en">Underbust</span><span class="vi">Vòng chân ngực</span></b><i><span class="en">Where your bra band sits</span><span class="vi">Đúng chỗ dây áo lót nằm</span></i></span><span class="sd-o"><input id="sd3" data-n="3" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd4"><span class="sd-n">4</span><span class="sd-t"><b><span class="en">Natural waist</span><span class="vi">Vòng eo tự nhiên</span></b><i><span class="en">Lean sideways: the crease is your waist</span><span class="vi">Nghiêng người, chỗ gập là eo</span></i></span><span class="sd-o"><input id="sd4" data-n="4" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd5"><span class="sd-n">5</span><span class="sd-t"><b><span class="en">Apex to apex</span><span class="vi">Khoảng cách 2 đỉnh ngực</span></b><i><span class="en">Straight across, point to point</span><span class="vi">Đo thẳng đỉnh này sang đỉnh kia</span></i></span><span class="sd-o"><input id="sd5" data-n="5" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd6"><span class="sd-n">6</span><span class="sd-t"><b><span class="en">Front waist length</span><span class="vi">Dài thân trước</span></b><i><span class="en">Side neck → over the apex → waist</span><span class="vi">Chân cổ → qua đỉnh ngực → eo</span></i></span><span class="sd-o"><input id="sd6" data-n="6" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd7"><span class="sd-n">7</span><span class="sd-t"><b><span class="en">Back length</span><span class="vi">Dài lưng</span></b><i><span class="en">Neck bone → waist</span><span class="vi">Đốt xương gáy → eo</span></i></span><span class="sd-o"><input id="sd7" data-n="7" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd8"><span class="sd-n">8</span><span class="sd-t"><b><span class="en">Bicep</span><span class="vi">Vòng bắp tay</span></b><i><span class="en">Fullest part, arm relaxed</span><span class="vi">Chỗ to nhất, tay thả lỏng</span></i></span><span class="sd-o"><input id="sd8" data-n="8" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd9"><span class="sd-n">9</span><span class="sd-t"><b><span class="en">Sleeve length</span><span class="vi">Dài tay</span></b><i><span class="en">Only if your gown has sleeves</span><span class="vi">Chỉ đo khi váy có tay</span></i></span><span class="sd-o"><input id="sd9" data-n="9" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd10"><span class="sd-n">10</span><span class="sd-t"><b><span class="en">Wrist</span><span class="vi">Vòng cổ tay</span></b><i><span class="en">Only if your gown has sleeves</span><span class="vi">Chỉ đo khi váy có tay</span></i></span><span class="sd-o"><input id="sd10" data-n="10" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd11"><span class="sd-n">11</span><span class="sd-t"><b><span class="en">High hip</span><span class="vi">Vòng mông trên</span></b><i><span class="en">8–10 cm below the waist</span><span class="vi">Dưới eo 8–10 cm</span></i></span><span class="sd-o"><input id="sd11" data-n="11" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd12"><span class="sd-n">12</span><span class="sd-t"><b><span class="en">Full hip</span><span class="vi">Vòng mông</span></b><i><span class="en">Fullest part, feet together</span><span class="vi">Chỗ đầy nhất, khép chân</span></i></span><span class="sd-o"><input id="sd12" data-n="12" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd13"><span class="sd-n">13</span><span class="sd-t"><b><span class="en">Waist to floor</span><span class="vi">Eo xuống sàn</span></b><i><span class="en">Down your side, barefoot</span><span class="vi">Dọc bên hông, chân trần</span></i></span><span class="sd-o"><input id="sd13" data-n="13" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label>
+<label class="sd-r" for="sd14"><span class="sd-n">14</span><span class="sd-t"><b><span class="en">Hollow to floor</span><span class="vi">Hõm cổ xuống sàn</span></b><i><span class="en">Barefoot</span><span class="vi">Chân trần</span></i></span><span class="sd-o"><input id="sd14" data-n="14" inputmode="decimal" autocomplete="off" maxlength="6"><em>cm</em></span></label><label class="sd-r" for="sd_cao"><span class="sd-n">·</span><span class="sd-t"><b><span class="en">Height</span><span class="vi">Chiều cao</span></b><i><span class="en">Barefoot</span><span class="vi">Chân trần</span></i></span><span class="sd-o"><input id="sd_cao" inputmode="decimal" autocomplete="off" maxlength="5"><em>cm</em></span></label><label class="sd-r" for="sd_nang"><span class="sd-n">·</span><span class="sd-t"><b><span class="en">Weight</span><span class="vi">Cân nặng</span></b><i><span class="en">Optional</span><span class="vi">Không bắt buộc</span></i></span><span class="sd-o"><input id="sd_nang" inputmode="decimal" autocomplete="off" maxlength="5"><em>kg</em></span></label><label class="sd-r" for="sd_got"><span class="sd-n">·</span><span class="sd-t"><b><span class="en">Heel height</span><span class="vi">Độ cao gót</span></b><i><span class="en">Wedding shoes; no shoes yet? put 7</span><span class="vi">Giày cưới; chưa có ghi 7</span></i></span><span class="sd-o"><input id="sd_got" inputmode="decimal" autocomplete="off" maxlength="5"><em>cm</em></span></label>
+  </div>
+  <div class="sign-r" style="margin-top:12px"><button type="button" class="btn-s" id="sdLuu"><span class="en">Save my measurements</span><span class="vi">Lưu số đo</span></button></div>
+  <p class="loi" id="sdLoi" hidden></p>
+</section>
+
+<section>
+  <h2><span class="num">6</span><span class="en">Payment details</span><span class="vi">Thông tin chuyển khoản</span></h2>
+  <p class="note"><span class="en">Our bank details, with a copy button for each line:</span><span class="vi">Thông tin tài khoản (có nút Copy):</span> <a href="https://vietnamweddinggown.com/made-to-measure.html#pay" target="_blank" rel="noopener">vietnamweddinggown.com/made-to-measure#pay</a></p>
+  <p class="note"><span class="en">Reference: your name. Wise, Remitly or SWIFT. Send us the receipt on WhatsApp.</span><span class="vi">Nội dung: tên khách · Wise, Remitly hoặc SWIFT · gửi biên lai qua WhatsApp.</span></p>
+  <p class="note"><span class="en">Full process and measuring guide:</span><span class="vi">Quy trình + hướng dẫn đo:</span> <a href="https://vietnamweddinggown.com/made-to-measure.html" target="_blank" rel="noopener">vietnamweddinggown.com/made-to-measure</a></p>
+</section>
+
+<footer>
+  <div class="brand">Dolinhanh Bridal Atelier</div>
+  WhatsApp +84 359 950 588 · Instagram @dolinhanh.bridal<br>
+  vietnamweddinggown.com
+</footer>
+
+</div>
+<script>var LANG_MAC_DINH="en";
+function moLb(d,giu){
+  var x=document.createElement("button"); x.type="button"; x.className="lb-x"; x.setAttribute("aria-label","Close"); x.textContent="×";
+  function dong(){ d.remove(); x.remove(); document.removeEventListener("keydown",esc); }
+  function esc(e){ if(e.key==="Escape") dong(); }
+  if(!giu) d.addEventListener("click",dong); x.addEventListener("click",dong); document.addEventListener("keydown",esc);
+  document.body.appendChild(d); document.body.appendChild(x);
+}
+(function(){
+  var KEY="so_lang", h=document.documentElement, l=LANG_MAC_DINH;
+  try{ l=localStorage.getItem(KEY)||l; }catch(e){}
+  function set(x){
+    h.setAttribute("data-lang",x);
+    document.querySelectorAll(".lang button").forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.l===x?"true":"false"); });
+    try{ localStorage.setItem(KEY,x); }catch(e){}
+  }
+  set(l);
+  document.querySelectorAll(".lang button").forEach(function(b){ b.addEventListener("click",function(){ set(b.dataset.l); }); });
+  function itemOf(f){ var srcs=[].map.call(f.querySelectorAll("img"),function(x){return x.src;}); var c=f.querySelector("figcaption"); return {srcs:srcs,cap:c?c.innerHTML:""}; }
+  function gal(items,start){
+    var d=document.createElement("div"); d.className="lb lb-gal";
+    var tr=document.createElement("div"); tr.className="gal-tr"; d.appendChild(tr);
+    items.forEach(function(it){ var sl=document.createElement("div"); sl.className="gal-sl";
+      it.srcs.forEach(function(s){ var i=document.createElement("img"); i.src=s; sl.appendChild(i); });
+      if(it.cap){ var p=document.createElement("p"); p.className="lb-cap"; p.innerHTML=it.cap; sl.appendChild(p); }
+      tr.appendChild(sl); });
+    var dem=document.createElement("div"); dem.className="gal-dem"; d.appendChild(dem);
+    function cur(){ return Math.round(tr.scrollLeft/tr.clientWidth); }
+    function upd(){ dem.textContent=(cur()+1)+" / "+items.length; }
+    function go(k){ tr.scrollTo({left:Math.max(0,Math.min(items.length-1,k))*tr.clientWidth,behavior:"smooth"}); }
+    if(items.length>1){ ["‹","›"].forEach(function(t,ix){ var bt=document.createElement("button"); bt.type="button"; bt.className="gal-nut gal-"+(ix?"sau":"truoc"); bt.textContent=t;
+      bt.addEventListener("click",function(e){ e.stopPropagation(); go(cur()+(ix?1:-1)); }); d.appendChild(bt); }); }
+    tr.addEventListener("scroll",upd,{passive:true});
+    d.addEventListener("keydown",function(e){ if(e.key==="ArrowRight") go(cur()+1); if(e.key==="ArrowLeft") go(cur()-1); });
+    moLb(d, true);
+    requestAnimationFrame(function(){ tr.scrollLeft=start*tr.clientWidth; upd(); });
+    document.addEventListener("keydown",function k(e){ if(!document.body.contains(d)){ document.removeEventListener("keydown",k); return; } if(e.key==="ArrowRight") go(cur()+1); if(e.key==="ArrowLeft") go(cur()-1); });
+  }
+  document.querySelectorAll(".hang").forEach(function(h){
+    var figs=[].slice.call(h.children);
+    figs.forEach(function(f,ix){ f.addEventListener("click",function(){ gal(figs.map(itemOf),ix); }); });
+  });
+  document.querySelectorAll(".photos img").forEach(function(im){
+    im.addEventListener("click",function(){ var d=document.createElement("div"); d.className="lb"; var i=document.createElement("img"); i.src=im.src; d.appendChild(i); moLb(d); });
+  });
+  document.querySelectorAll(".buoc-nut").forEach(function(b){
+    b.addEventListener("click",function(){
+      var figs=[].slice.call(b.closest(".vay").querySelector(".hang").children), l=b.dataset.loai;
+      var k=figs.findIndex(function(f){ return l==="khach"?f.classList.contains("khach"):l==="vai"?f.classList.contains("opt"):(!f.classList.contains("khach")&&!f.classList.contains("opt")); });
+      if(k>=0) gal(figs.map(itemOf),k);
+    });
+  });
+})();
+
+// Ký HĐ online: gõ tên + ký ngón tay → vẽ ảnh HĐ đã ký (canvas) → khách lưu, gửi WhatsApp
+(function(){
+  var cv=document.getElementById("kyCv"); if(!cv) return;
+  var ctx=cv.getContext("2d"), dang=false, coNet=false;
+  ctx.lineWidth=2.6; ctx.lineCap="round"; ctx.lineJoin="round"; ctx.strokeStyle="#1d1d1b";
+  function diem(e){ var r=cv.getBoundingClientRect(); return [(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height]; }
+  cv.addEventListener("pointerdown",function(e){ dang=true; cv.setPointerCapture(e.pointerId); var p=diem(e); ctx.beginPath(); ctx.moveTo(p[0],p[1]); });
+  cv.addEventListener("pointermove",function(e){ if(!dang) return; var p=diem(e); ctx.lineTo(p[0],p[1]); ctx.stroke(); coNet=true; });
+  ["pointerup","pointercancel"].forEach(function(n){ cv.addEventListener(n,function(){ dang=false; }); });
+  document.getElementById("kyXoa").addEventListener("click",function(){ ctx.clearRect(0,0,cv.width,cv.height); coNet=false; });
+
+  var vi=function(){ return document.documentElement.getAttribute("data-lang")==="vi"; };
+  var loi=document.getElementById("kyLoi");
+  function baoLoi(en,v){ loi.textContent=vi()?v:en; loi.hidden=false; }
+
+  function catKy(){ // cắt khoảng trắng quanh chữ ký
+    var d=ctx.getImageData(0,0,cv.width,cv.height).data, x0=cv.width,y0=cv.height,x1=0,y1=0;
+    for(var y=0;y<cv.height;y++)for(var x=0;x<cv.width;x++){ if(d[(y*cv.width+x)*4+3]>10){ if(x<x0)x0=x; if(x>x1)x1=x; if(y<y0)y0=y; if(y>y1)y1=y; } }
+    return [Math.max(0,x0-6),Math.max(0,y0-6),Math.min(cv.width,x1+6)-Math.max(0,x0-6),Math.min(cv.height,y1+6)-Math.max(0,y0-6)];
+  }
+  function dong(c,txt,x,y,w,lh){ // xuống dòng theo bề rộng, trả y mới
+    var tu=txt.split(" "), l="";
+    for(var i=0;i<tu.length;i++){ var th=l?l+" "+tu[i]:tu[i]; if(c.measureText(th).width>w&&l){ c.fillText(l,x,y); y+=lh; l=tu[i]; } else l=th; }
+    if(l){ c.fillText(l,x,y); y+=lh; } return y;
+  }
+
+  document.getElementById("kyTao").addEventListener("click",function(){
+    loi.hidden=true;
+    var ten=document.getElementById("kyTen").value.trim();
+    if(!ten) return baoLoi("Please type your full name.","Khách cần gõ họ tên.");
+    if(!coNet) return baoLoi("Please sign in the box.","Khách cần ký vào ô.");
+    if(!document.getElementById("kyDongY").checked) return baoLoi("Please tick the box to agree.","Khách cần tick ô đồng ý.");
+
+    var W=1080, H=2060, c=document.createElement("canvas"); c.width=W; c.height=H; var g=c.getContext("2d");
+    g.fillStyle="#fff"; g.fillRect(0,0,W,H);
+    g.fillStyle="#8A6B41"; g.font="600 20px 'Be Vietnam Pro',Helvetica,Arial"; g.fillText("DOLINHANH BRIDAL ATELIER · MADE TO MEASURE",70,90);
+    g.fillStyle="#22231F"; g.font="600 54px 'Cormorant Garamond',Georgia,serif"; g.fillText("Order Agreement",70,160);
+    g.font="400 22px 'Be Vietnam Pro',Helvetica,Arial"; g.fillStyle="#6E6B63";
+    g.fillText("Order MTM-1812-SO · 18 December 2026",70,200);
+    var y=260; g.fillStyle="#22231F";
+    var muc=[
+      ["Parties","Dolinhanh Bridal Atelier (Vietnam) and "+ten+" (France)"],
+      ["Pieces","One made-to-measure wedding dress and one bridal suit, from the bride's photos of 15 December 2026. Dress: strapless, folded band across the bust and draped pleats across the waist, the large flower at the hip, long train and a slit. Suit: fitted peplum jacket with a shawl collar and the long skirt. Both in satin or mikado, fabric chosen together after the sketches. Gift: a ready-made veil from our collection."],
+      ["Price","US$2,460 (dress US$1,580 + suit US$980, less US$100 off the dress), gift veil included, shipping not included. Anything added later is quoted first and added only if the bride agrees."],
+      ["Payments","Deposit US$200 (received, part of the total) · rest of 40% US$784 after the sketches are approved, then fabric is ordered · 30% US$738 when the corset and jacket are built · final 30% US$738 when both pieces are finished, before handover."],
+      ["Timing","Both pieces finished by the end of March 2027, provided payments and approvals arrive on time. Wedding 7 May 2027; in Paris by 26 April 2027."],
+      ["Terms","Sketches, fabric, colour and measurements confirmed in writing before production. Handmade, about 90% like the inspiration photos. Fit approved by photos, videos or video call; small local alterations at the bride's cost. Collected by the bride's friend in Vietnam (planned 6 to 16 April 2027) or shipped by DHL or FedEx; shipping and import duties, if any, paid by the bride. Payments are not refunded once the step they cover has started."],
+    ];
+    muc.forEach(function(m){
+      g.fillStyle="#8A6B41"; g.font="600 19px 'Be Vietnam Pro',Helvetica,Arial"; g.fillText(m[0].toUpperCase(),70,y);
+      g.fillStyle="#22231F"; g.font="400 25px 'Be Vietnam Pro',Helvetica,Arial"; y=dong(g,m[1],70,y+36,W-140,37)+22;
+    });
+    g.strokeStyle="#DEDBD2"; g.lineWidth=2; g.beginPath(); g.moveTo(70,y); g.lineTo(W-70,y); g.stroke(); y+=50;
+    var hn=new Date(), ngay=hn.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+    g.fillStyle="#6E6B63"; g.font="400 21px 'Be Vietnam Pro',Helvetica,Arial";
+    g.fillText("Signed by the bride",70,y); g.fillText("For Dolinhanh Bridal Atelier",600,y);
+    var k=catKy(), h=170, w=Math.min(440,k[2]*h/k[3]);
+    g.drawImage(cv,k[0],k[1],k[2],k[3],70,y+20,w,w*k[3]/k[2]);
+    g.fillStyle="#22231F"; g.font="600 25px 'Be Vietnam Pro',Helvetica,Arial";
+    g.fillText(ten,70,y+225); g.fillText("Dolinhanh Bridal Atelier",600,y+225);
+    g.fillStyle="#6E6B63"; g.font="400 21px 'Be Vietnam Pro',Helvetica,Arial";
+    g.fillText(ngay+" · I agree",70,y+260); g.fillText("Countersigned on WhatsApp",600,y+260);
+    g.fillText("WhatsApp +84 359 950 588 · vietnamweddinggown.com",70,H-60);
+    var url=c.toDataURL("image/png");
+    // bản chữ ký nhỏ (≤ 8000 ký tự) để lưu lên kho
+    var nh=document.createElement("canvas"), sc=Math.min(1,220/k[2],70/k[3]); nh.width=Math.max(1,Math.round(k[2]*sc)); nh.height=Math.max(1,Math.round(k[3]*sc));
+    var nc=nh.getContext("2d"); nc.fillStyle="#fff"; nc.fillRect(0,0,nh.width,nh.height); nc.drawImage(cv,k[0],k[1],k[2],k[3],0,0,nh.width,nh.height);
+    var nho=nh.toDataURL("image/jpeg",0.6); if(nho.length>8000) nho=nh.toDataURL("image/jpeg",0.3);
+    if(window.__luuKy) window.__luuKy(ten,nho);
+    document.getElementById("kyAnh").src=url; document.getElementById("kyLuu").href=url;
+    var kq=document.getElementById("kyKq"); kq.hidden=false; kq.scrollIntoView({behavior:"smooth",block:"start"});
+  });
+})();
+
+// Số đo + chữ ký lưu ở kho Apps Script (DLA-may-do-kho) → mở link là thấy lại, cho cả khách và shop
+(function(){
+  var box=document.querySelector(".sd"); if(!box) return;
+  var API=box.dataset.api, DON=box.dataset.don, KHOA="dla-may-do-2026";
+  var vi=function(){ return document.documentElement.getAttribute("data-lang")==="vi"; };
+  var tt=document.getElementById("sdTT"), loi=document.getElementById("sdLoi"), nut=document.getElementById("sdLuu");
+  var BAT_BUOC=[1,2,3,4,5,6,7,11,12,13,14];
+  function ngay(iso){ var d=new Date(iso); return d.toLocaleDateString(vi()?"vi-VN":"en-GB",{day:"numeric",month:"short",year:"numeric"})+" "+d.toLocaleTimeString(vi()?"vi-VN":"en-GB",{hour:"2-digit",minute:"2-digit"}); }
+  var SD=null, KY=null;
+  function veSoDo(){
+    if(!SD){ tt.hidden=true; return; }
+    for(var i=1;i<=14;i++){ var el=document.getElementById("sd"+i); if(el&&document.activeElement!==el) el.value=SD.m&&SD.m[i]!=null?SD.m[i]:""; }
+    ["cao","nang","got"].forEach(function(k){ var el=document.getElementById("sd_"+k); if(document.activeElement!==el) el.value=SD[k]!=null?SD[k]:""; });
+    var n=Object.keys(SD.m||{}).length;
+    tt.textContent=(vi()?"✓ Đã lưu "+n+"/14 số đo · ":"✓ Saved "+n+"/14 measurements · ")+ngay(SD.luc);
+    tt.hidden=false;
+  }
+  function veKy(){
+    var el=document.getElementById("daKy"); if(!el) return;
+    if(!KY || new Date(KY.luc) < new Date("2026-11-12T09:00:00Z")){ el.hidden=true; return; } // 12/11: HĐ cập nhật mẫu mới → chữ ký cũ không tính, khách ký lại
+    el.textContent=(vi()?"✓ Đã ký bởi ":"✓ Signed by ")+KY.ten+" · "+ngay(KY.luc);
+    if(KY.anh){ var im=document.createElement("img"); im.src=KY.anh; im.alt="Signature"; el.appendChild(im); }
+    el.hidden=false;
+  }
+  function ve(){ veSoDo(); veKy(); }
+  document.querySelectorAll(".lang button").forEach(function(b){ b.addEventListener("click",function(){ setTimeout(ve,0); }); });
+
+  function goi(body){
+    return fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body)}).then(function(r){ return r.json(); });
+  }
+  fetch(API+"?don="+encodeURIComponent(DON)).then(function(r){ return r.json(); }).then(function(d){
+    if(d&&d.ok){ SD=d.sodo; KY=d.ky; ve(); }
+  }).catch(function(){});
+
+  nut.addEventListener("click",function(){
+    loi.hidden=true;
+    var m={}, thieu=[];
+    for(var i=1;i<=14;i++){ var v=document.getElementById("sd"+i).value.trim().replace(",","."); if(v){ var x=parseFloat(v); if(!(x>0&&x<400)){ loi.textContent=(vi()?"Số "+i+" chưa đúng.":"Number "+i+" doesn't look right."); loi.hidden=false; return; } m[i]=x; } else if(BAT_BUOC.indexOf(i)>=0) thieu.push(i); }
+    var body={k:KHOA,don:DON,a:"sodo",m:m,ten:"So (France)"};
+    ["cao","nang","got"].forEach(function(k){ body[k]=document.getElementById("sd_"+k).value.trim().replace(",","."); });
+    nut.disabled=true; nut.textContent=vi()?"Đang lưu…":"Saving…";
+    goi(body).then(function(d){
+      nut.disabled=false; nut.textContent=vi()?"Lưu số đo":"Save my measurements";
+      if(!d.ok) throw 0;
+      SD=d.sodo; veSoDo();
+      if(thieu.length){ loi.textContent=(vi()?"Đã lưu. Còn thiếu số: ":"Saved. Still missing: ")+thieu.join(", "); loi.hidden=false; }
+    }).catch(function(){
+      nut.disabled=false; nut.textContent=vi()?"Lưu số đo":"Save my measurements";
+      loi.textContent=vi()?"Chưa lưu được. Kiểm tra mạng rồi bấm lại.":"Couldn't save. Check your connection and tap Save again."; loi.hidden=false;
+    });
+  });
+
+  // sign.js gọi khi khách ký xong
+  window.__luuKy=function(ten,anh){
+    goi({k:KHOA,don:DON,a:"ky",ten:ten,anh:anh}).then(function(d){ if(d.ok){ KY=d.ky; veKy(); } }).catch(function(){});
+  };
+})();
+</script></body></html>
